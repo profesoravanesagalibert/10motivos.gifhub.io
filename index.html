@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rompecabezas del Aula Inclusiva</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos generales para la visualización del rompecabezas */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f7f7f7;
+            padding: 20px;
+        }
+        .puzzle-grid {
+            display: grid;
+            /* Diseño para móvil: 1 columna, Desktop: 3 columnas */
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .puzzle-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .puzzle-piece {
+            /* Simulación de forma de rompecabezas (usando un borde redondeado para el concepto) */
+            border-radius: 1rem;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            cursor: default;
+            position: relative;
+            padding: 1.5rem;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .puzzle-piece:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .piece-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            opacity: 0.1;
+            position: absolute;
+            top: 0.5rem;
+            right: 1.5rem;
+            line-height: 1;
+        }
+        .concept-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 text-center mb-4">
+            El Aula Inclusiva: 10 Claves para Transformar la Enseñanza
+        </h1>
+        <p class="text-center text-gray-600 mb-10 text-lg">
+            Cada pieza es fundamental y se conecta para construir una pedagogía de la diversidad.
+        </p>
+        
+
+        <!-- Introducción - Pieza Central -->
+        <div class="bg-indigo-100 border-l-8 border-indigo-500 p-6 rounded-xl shadow-lg mb-10">
+            <h2 class="text-2xl font-bold text-indigo-700 mb-2">💡 Pieza Central: El Eje</h2>
+            <p class="text-indigo-800">
+                Transitar desde una pedagogía de la homogeneidad hacia una **Pedagogía de la Diversidad** es fundamental. El alumno/a es el centro del diseño de la experiencia.
+            </p>
+        </div>
+
+        <!-- Piezas del Rompecabezas -->
+        <div class="puzzle-grid">
+
+            <!-- PIEZA 1: Rojo Coral -->
+            <div class="puzzle-piece bg-red-100 border-b-4 border-red-500" style="background-color: #FFF3F3;">
+                <span class="piece-number">1</span>
+                <div>
+                    <div class="concept-title text-red-600">Tránsito a la Pedagogía de la Diversidad</div>
+                    <p class="text-gray-700 font-semibold">Concepto: Dejar la Homogeneidad.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Las prácticas son siempre diversificadas. Las diferencias se reconocen como un recurso y una riqueza.</p>
+            </div>
+
+            <!-- PIEZA 2: Turquesa -->
+            <div class="puzzle-piece bg-teal-100 border-b-4 border-teal-500" style="background-color: #E6FFFB;">
+                <span class="piece-number">2</span>
+                <div>
+                    <div class="concept-title text-teal-600">Experiencias Auténticas y Relevantes</div>
+                    <p class="font-semibold text-gray-700">Concepto: Problemas de la Vida Real.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Las actividades son significativas, funcionales y aplicables al contexto vital de los estudiantes.</p>
+            </div>
+
+            <!-- PIEZA 3: Azul Claro -->
+            <div class="puzzle-piece bg-blue-100 border-b-4 border-blue-500" style="background-color: #F0F8FF;">
+                <span class="piece-number">3</span>
+                <div>
+                    <div class="concept-title text-blue-600">Currículo Centrado en Conceptos Esenciales</div>
+                    <p class="font-semibold text-gray-700">Concepto: Ir a la Esencia del Contenido.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Se utiliza el contenido como un **medio** para el máximo desarrollo de las capacidades.</p>
+            </div>
+
+            <!-- PIEZA 4: Amarillo Mostaza -->
+            <div class="puzzle-piece bg-yellow-100 border-b-4 border-yellow-500" style="background-color: #FFFDEE;">
+                <span class="piece-number">4</span>
+                <div>
+                    <div class="concept-title text-yellow-700">Enseñanza y Evaluación Inseparables</div>
+                    <p class="font-semibold text-gray-700">Concepto: Evaluación Continua y Formativa.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: La evaluación da **retroalimentación** constante para ajustar la planificación y verificar avances personales.</p>
+            </div>
+
+            <!-- PIEZA 5: Verde Menta -->
+            <div class="puzzle-piece bg-green-100 border-b-4 border-green-500" style="background-color: #F0FFF4;">
+                <span class="piece-number">5</span>
+                <div>
+                    <div class="concept-title text-green-600">Ajuste Flexible (Contenidos, Procesos, Productos)</div>
+                    <p class="font-semibold text-gray-700">Concepto: Modificar el QUÉ y el CÓMO.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: El docente ajusta constantemente los contenidos, procesos y resultados esperados según las necesidades.</p>
+            </div>
+
+            <!-- PIEZA 6: Púrpura Lavanda -->
+            <div class="puzzle-piece bg-purple-100 border-b-4 border-purple-500" style="background-color: #FAF5FF;">
+                <span class="piece-number">6</span>
+                <div>
+                    <div class="concept-title text-purple-600">Promoción de la Autorregulación y la Autonomía</div>
+                    <p class="font-semibold text-gray-700">Concepto: El Poder de la Elección.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Se ofrecen oportunidades para que los alumnos elijan y decidan aspectos de la clase, favoreciendo su autogestión.</p>
+            </div>
+
+            <!-- PIEZA 7: Celeste Brillante -->
+            <div class="puzzle-piece bg-cyan-100 border-b-4 border-cyan-500" style="background-color: #F0F8FF;">
+                <span class="piece-number">7</span>
+                <div>
+                    <div class="concept-title text-cyan-600">Privilegiar la Colaboración y el Apoyo Mutuo</div>
+                    <p class="font-semibold text-gray-700">Concepto: Aprender Juntos.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Fomentar el trabajo en **grupos heterogéneos** y el Aprendizaje Cooperativo.</p>
+            </div>
+
+            <!-- PIEZA 8: Naranja Cobre -->
+            <div class="puzzle-piece bg-orange-100 border-b-4 border-orange-500" style="background-color: #FFF7ED;">
+                <span class="piece-number">8</span>
+                <div>
+                    <div class="concept-title text-orange-600">Consideración de los Puntos de Partida</div>
+                    <p class="font-semibold text-gray-700">Concepto: Conocer al Estudiante.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: La planificación toma en cuenta el "estado inicial", características, necesidades e intereses de **cada** estudiante.</p>
+            </div>
+
+            <!-- PIEZA 9: Naranja Suave -->
+            <div class="puzzle-piece bg-yellow-100 border-b-4 border-yellow-600" style="background-color: #FFFBEA;">
+                <span class="piece-number">9</span>
+                <div>
+                    <div class="concept-title text-yellow-600">Diversificación de Actividades y Agrupamientos</div>
+                    <p class="font-semibold text-gray-700">Concepto: Variedad en el Aula.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Se programan diferentes actividades y se utilizan diversos modos de agrupar a los estudiantes.</p>
+            </div>
+
+            <!-- PIEZA 10: Rojo Ladrillo -->
+            <div class="puzzle-piece bg-red-200 border-b-4 border-red-700" style="background-color: #FEEEEE;">
+                <span class="piece-number">10</span>
+                <div>
+                    <div class="concept-title text-red-700">Clima Acogedor y Altas Expectativas</div>
+                    <p class="font-semibold text-gray-700">Concepto: Confianza y Respeto.</p>
+                </div>
+                <p class="text-sm text-gray-600 mt-2">Detalle Clave: Se crea un clima emocional favorable y se mantienen **altas expectativas** en la capacidad de progreso de cada alumno.</p>
+            </div>
+
+        </div>
+        <!-- Pie de Infografía (Pieza Final que Sostiene el Marco) -->
+        <div class="bg-gray-100 p-6 rounded-xl shadow-lg mt-10 text-center">
+            <p class="text-gray-700 font-bold mb-2">📚 Fuente principal: Clase 3 - Personalización de las trayectorias escolares: estrategias de aula/grupo (Silvana Corso).</p>
+            <p class="text-xl text-green-700 font-bold">✅ ¡Recuerda! El aula inclusiva es un espacio seguro y de pleno derecho para la participación de todos.</p>
+        </div>
+    </div>
+</body>
+</html>
